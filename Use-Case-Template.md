@@ -1,5 +1,5 @@
 ***
-**Use Case Name** : Leave Contact Details
+##  **Use Case Name** : Leave Contact Details
 
 **Primary Actor:** Website User
 
@@ -35,7 +35,7 @@
 
 • The user's contact details are stored in the system or department for further action, such as responding to the user's message or Sending a message on the newsletter.
 ***
-**Use Case Name:** Donate
+## **Use Case Name:** Donate
 
 **Primary Actor:** Website User
 
@@ -77,7 +77,7 @@
 
 • The association may send a tax receipt or other acknowledgement to the user's email or mailing address, as required by law or policy.
 ***
-**Use Case Name:** Send Newsletter Message
+## **Use Case Name:** Send Newsletter Message
 
 **Primary Actor:** Website Administrator
 
