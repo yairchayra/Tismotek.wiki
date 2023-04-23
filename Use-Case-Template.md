@@ -1,4 +1,4 @@
-***
+
 ##  **Use Case Name** : Leave Contact Details
 
 **Primary Actor:** Website User
@@ -34,7 +34,7 @@
 **Postconditions:**
 
 • The user's contact details are stored in the system or department for further action, such as responding to the user's message or Sending a message on the newsletter.
-***
+
 ## **Use Case Name:** Donate
 
 **Primary Actor:** Website User
@@ -76,7 +76,7 @@
 • The user's donation is processed securely through the payment gateway and stored in the system for accounting and reporting purposes.
 
 • The association may send a tax receipt or other acknowledgement to the user's email or mailing address, as required by law or policy.
-***
+
 ## **Use Case Name:** Send Newsletter Message
 
 **Primary Actor:** Website Administrator
@@ -122,4 +122,3 @@
 • The newsletter message is distributed to the selected mailing lists through the system's email or messaging service.
 
 • The administrator may receive feedback or responses from the subscribers or readers of the newsletter, either through the website or through other channels.
-***
