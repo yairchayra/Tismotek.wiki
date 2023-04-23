@@ -1,10 +1,10 @@
-Non-functional Requirements:
+## Non-functional Requirements:
 
 1. The website shall be accessible on multiple devices such as desktops, laptops, tablets, and mobile phones.
 2. The colors of the website should match the logo of the association.
 3. The website should be suitable for the use of several hundred users.
 
-Functional Requirements:
+## Functional Requirements:
 
 1. The website shall allow users to make donations using various payment methods such as credit card, debit card, PayPal.
 2. The website shall provide a functionality to allow users to subscribe to a newsletter by providing their email address.
