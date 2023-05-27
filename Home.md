@@ -1,1 +1,2 @@
-Welcome to the Tismotek wiki!
+Tismotek Association Website - Project Wiki
+Welcome to the Tismotek Association Website Project Wiki! Here, we document all the essential information related to the development and maintenance of the Tismotek Association's new website. As third-year software engineering students at Azrieli College of Engineering, we are excited to collaborate on this meaningful project and provide valuable support to the parents of children with Down syndrome.
