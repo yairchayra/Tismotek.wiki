@@ -1,0 +1,9 @@
+Here's the table converted into a Markdown table format:
+
+| Risk                                      | Likelihood of Occurrence | Steps to Reduce Risk                                                                                                                                     | Severity |
+|-------------------------------------------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| Limited Experience                         | High                    | Seek guidance from professors, mentors, or industry professionals. Take advantage of online resources and tutorials to enhance knowledge and skills.     | Low      |
+| Time Constraints                           | High                    | Create a realistic project schedule, prioritize tasks effectively, and communicate with team members to manage time efficiently. Break down the project into manageable tasks and allocate time accordingly. | Medium   |
+| Inadequate Testing                         | Medium                  | Allocate sufficient time for testing, create a comprehensive test plan, and prioritize critical areas of the website.                                    | High     |
+| Ineffective Communication                   | Medium                  | Establish regular team meetings, use collaboration tools for effective communication, and encourage open and transparent communication channels. Document important decisions and action items to avoid misunderstandings. | Medium   |
+| Version Control Issues                     | Medium                  | Ensure all team members are trained in using version control tools properly. Follow best practices for branching, merging, and resolving conflicts. Maintain a clear version control workflow and communicate any changes or updates. | High     |
